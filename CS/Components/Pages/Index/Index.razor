@@ -3,15 +3,15 @@
 @using DevExpress.Images.Blazor
 
 <DxRibbon>
-	<DxRibbonApplicationTab Text="Export" IconUrl="@Icon.Share">
+	<DxRibbonApplicationTab Text="Export" IconUrl="@Icons.Share">
 		<DxRibbonApplicationTabItem Text="CSV"
-									IconUrl="@Icon.Table"
+									IconUrl="@Icons.Table"
 									Click="Grid_ExportToCsv" />
 		<DxRibbonApplicationTabItem Text="PDF"
-									IconUrl="@Icon.Document"
+									IconUrl="@Icons.Document"
 									Click="Grid_ExportToPdf" />
 		<DxRibbonApplicationTabItem Text="XLSX"
-									IconUrl="@Icon.Table"
+									IconUrl="@Icons.Table"
 									Click="Grid_ExportToXlsx" />
 	</DxRibbonApplicationTab>
 	<DxRibbonTab Text="Home">
@@ -19,23 +19,23 @@
 			<DxRibbonToggleItem Text="Search Box"
 								Tooltip="Toggle Search Box"
 								Click="Grid_ToggleSearch"
-								IconUrl="@Icon.Search" />
+								IconUrl="@Icons.Search" />
 			<DxRibbonToggleItem Text="Filter Panel"
 								Tooltip="Toggle Filter Row"
 								Click="Grid_ToggleFilterRow"
-								IconUrl="@Icon.Filter" />
+								IconUrl="@Icons.Filter" />
 			<DxRibbonToggleItem Text="Group Panel"
 								Tooltip="Toggle Group Panel"
 								Click="Grid_ToggleGroupPanel"
-								IconUrl="@Icon.Group" />
+								IconUrl="@Icons.Group" />
 			<DxRibbonItem Text="Show Column Chooser"
 						  Tooltip="Show Column Chooser"
 						  Click="Grid_ShowColumnChooser"
-						  IconUrl="@Icon.ColumnChooser" />
+						  IconUrl="@Icons.ColumnChooser" />
 			<DxRibbonToggleItem Text="Group Data"
 								Tooltip="Toggle Grouping"
 								Click="Grid_ToggleGrouping"
-								IconUrl="@Icon.Group" />
+								IconUrl="@Icons.Group" />
 			<DxRibbonItem Text="Total Summary"
 						  SplitDropDownButton="true"
 						  Tooltip="Total Summary"
@@ -60,28 +60,28 @@
 			<DxRibbonItem Text="New Row"
 						  Tooltip="New Row"
 						  Click="Grid_NewItem"
-						  IconUrl="@Icon.Document" />
+						  IconUrl="@Icons.Document" />
 			<DxRibbonItem Text="Delete Row"
 						  Tooltip="Delete Row"
 						  Click="Grid_DeleteItem"
-						  IconUrl="@Icon.Delete" />
+						  IconUrl="@Icons.Delete" />
 			<DxRibbonComboBoxItem Data="EditModeItems"
 								  @bind-Value="CurrentEditMode"
 								  TextFieldName="@nameof(EditModeItem.Text)"
 								  ValueFieldName="@nameof(EditModeItem.Value)" />
 			<DxRibbonItem Text="Export"
-						  IconUrl="@Icon.Share"
+						  IconUrl="@Icons.Share"
 						  SplitDropDownButton="true"
 						  IsPrimary="false"
 						  Tooltip="Export">
 				<DxRibbonItem Text="CSV" Tooltip="CSV"
-							  IconUrl="@Icon.Table"
+							  IconUrl="@Icons.Table"
 							  Click="Grid_ExportToCsv" />
 				<DxRibbonItem Text="PDF" Tooltip="PDF"
-							  IconUrl="@Icon.Document"
+							  IconUrl="@Icons.Document"
 							  Click="Grid_ExportToPdf" />
 				<DxRibbonItem Text="XLSX" Tooltip="XLSX"
-							  IconUrl="@Icon.Table"
+							  IconUrl="@Icons.Table"
 							  Click="Grid_ExportToXlsx" />
 			</DxRibbonItem>
 		</DxRibbonGroup>
