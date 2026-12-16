@@ -27,7 +27,7 @@ This example uses `DxRibbon` to modify the following `DxGrid` settings and execu
 		<DxRibbonGroup Text="Grid Customization">
 			<DxRibbonToggleItem Text="@(ShowFilterPanel ? "Hide Filter Panel" : "Show Filter Panel")"
 								Tooltip="Toggle Filter Panel"
-								IconUrl="@Icons.Filter"
+								IconUrl="@Icons.FilterFunnel"
 								Click="Grid_ToggleFilterPanel" />
         </DxRibbonGroup>
     </DxRibbonTab>
